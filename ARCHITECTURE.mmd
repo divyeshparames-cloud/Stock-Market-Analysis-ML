@@ -1,0 +1,13 @@
+flowchart TD
+    A[User selects NSE or US ticker] --> B[Streamlit Dashboard]
+    B --> C[yfinance Data Collection]
+    C --> D[Pandas Data Cleaning]
+    D --> E[Technical Indicators: SMA, RSI, Returns, Volatility]
+    E --> F[Feature and Next-Session Target Creation]
+    F --> G[Chronological Train/Test Split]
+    G --> H[Random Forest Regressor]
+    H --> I[MAE, RMSE, R2 Evaluation]
+    I --> J[Actual vs Predicted Chart]
+    E --> K[Price, Volume and RSI Charts]
+    J --> L[Streamlit Results Dashboard]
+    K --> L
